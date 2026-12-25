@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Daily Tasks | Muhammad Bilal</title>
+    <meta name="description" content="A clean and simple daily task management dashboard.">
+</head>
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="brand">
+                <div class="brand-icon">✓</div>
+                <div>
+                    <h1>My Daily Tasks</h1>
+                    <p>Stay organized. Get things done.</p>
+                </div>
+            </div>
+
+            <div class="profile">
+                <div class="profile-avatar">MB</div>
+                <div class="profile-info">
+                    <strong>Muhammad Bilal</strong>
+                    <span>Personal Workspace</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <!-- Welcome Section -->
+            <section class="welcome-section">
+                <div>
+                    <span class="eyebrow">YOUR PERSONAL TASK MANAGER</span>
+                    <h2>Make today count.</h2>
+                    <p>Keep track of your tasks and focus on what matters.</p>
+                </div>
+
+                <div class="date-card">
+                    <span>TODAY</span>
+                    <strong>25 December 2026</strong>
+                </div>
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats-grid" aria-label="Task summary">
+
+                <article class="stat-card">
+                    <div class="stat-icon total-icon">▤</div>
+                    <div>
+                        <span>Total Tasks</span>
+                        <h3>05</h3>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon active-icon">◷</div>
+                    <div>
+                        <span>Active Tasks</span>
+                        <h3>04</h3>
+                    </div>
+                </article>
+
+                <article class="stat-card">
+                    <div class="stat-icon completed-icon">✓</div>
+                    <div>
+                        <span>Completed</span>
+                        <h3>01</h3>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- Add Task Section -->
+            <section class="panel add-task-panel">
+                <div class="section-heading">
+                    <div>
+                        <span class="eyebrow">PLAN YOUR DAY</span>
+                        <h2>Add a New Task</h2>
+                    </div>
+                    <span class="heading-mark">+</span>
+                </div>
+
+                <form class="task-form">
+
+                    <div class="form-group task-input-group">
+                        <label for="task-title">Task Title</label>
+                        <input
+                            type="text"
+                            id="task-title"
+                            name="task-title"
+                            placeholder="What needs to be done?"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="due-date">Due Date</label>
+                        <input
+                            type="date"
+                            id="due-date"
+                            name="due-date"
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priority">Priority</label>
+                        <select id="priority" name="priority">
+                            <option value="low">Low</option>
+                            <option value="medium" selected>Medium</option>
+                            <option value="high">High</option>
+                        </select>
+                    </div>
+
+                    <button type="button" class="add-button">
+                        <span>+</span> Add Task
+                    </button>
+
+                </form>
+            </section>
+
+            <!-- Task List -->
+            <section class="panel task-panel">
+
+                <div class="section-heading task-heading">
+                    <div>
+                        <span class="eyebrow">YOUR WORKSPACE</span>
+                        <h2>My Tasks <span class="task-count">05</span></h2>
+                    </div>
+                </div>
+
+                <!-- Filters -->
+                <nav class="filter-bar" aria-label="Filter tasks">
+                    <button type="button" class="filter-button active">All <span>05</span></button>
+                    <button type="button" class="filter-button">Active <span>04</span></button>
+                    <button type="button" class="filter-button">Completed <span>01</span></button>
+                </nav>
+
+                <!-- Tasks -->
+                <ul class="task-list">
+
+                    <li class="task-item">
+                        <div class="task-main">
+                            <input type="checkbox" id="task1">
+                            <div class="task-details">
+                                <label for="task1">Complete HTML Assignment</label>
+                                <span class="task-category">Development</span>
+                            </div>
+                        </div>
+                        <div class="task-meta">
+                            <span class="priority high">High</span>
+                            <span class="due-date">26 Dec 2026</span>
+                            <div class="task-actions">
+                                <button type="button" aria-label="Edit task">Edit</button>
+                                <button type="button" aria-label="Delete task">Delete</button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="task-item">
+                        <div class="task-main">
+                            <input type="checkbox" id="task2">
+                            <div class="task-details">
+                                <label for="task2">Practice CSS Styling</label>
+                                <span class="task-category">Learning</span>
+                            </div>
+                        </div>
+                        <div class="task-meta">
+                            <span class="priority medium">Medium</span>
+                            <span class="due-date">27 Dec 2026</span>
+                            <div class="task-actions">
+                                <button type="button" aria-label="Edit task">Edit</button>
+                                <button type="button" aria-label="Delete task">Delete</button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="task-item completed-task">
+                        <div class="task-main">
+                            <input type="checkbox" id="task3" checked>
+                            <div class="task-details">
+                                <label for="task3">Create Project Folder</label>
+                                <span class="task-category">Organization</span>
+                            </div>
+                        </div>
+                        <div class="task-meta">
+                            <span class="priority low">Low</span>
+                            <span class="due-date">25 Dec 2026</span>
+                            <div class="task-actions">
+                                <button type="button" aria-label="Edit task">Edit</button>
+                                <button type="button" aria-label="Delete task">Delete</button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="task-item">
+                        <div class="task-main">
+                            <input type="checkbox" id="task4">
+                            <div class="task-details">
+                                <label for="task4">Learn Git Commands</label>
+                                <span class="task-category">Development</span>
+                            </div>
+                        </div>
+                        <div class="task-meta">
+                            <span class="priority high">High</span>
+                            <span class="due-date">28 Dec 2026</span>
+                            <div class="task-actions">
+                                <button type="button" aria-label="Edit task">Edit</button>
+                                <button type="button" aria-label="Delete task">Delete</button>
+                            </div>
+                        </div>
+                    </li>
+
+                    <li class="task-item">
+                        <div class="task-main">
+                            <input type="checkbox" id="task5">
+                            <div class="task-details">
+                                <label for="task5">Publish Project on GitHub</label>
+                                <span class="task-category">Deployment</span>
+                            </div>
+                        </div>
+                        <div class="task-meta">
+                            <span class="priority medium">Medium</span>
+                            <span class="due-date">30 Dec 2026</span>
+                            <div class="task-actions">
+                                <button type="button" aria-label="Edit task">Edit</button>
+                                <button type="button" aria-label="Delete task">Delete</button>
+                            </div>
+                        </div>
+                    </li>
+
+                </ul>
+
+                <div class="list-footer">
+                    Showing 5 tasks <span>•</span> Keep up the good work!
+                </div>
+
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>My Daily Tasks</p>
+            <span>Created by <strong>Muhammad Bilal</strong> · Full Stack Development with MERN</span>
+        </footer>
+
+    </div>
+
+</body>
+</html>
